@@ -1,0 +1,19 @@
+# write your code here
+a=int(input())
+marks=list(map(int,input().split()))
+if all(m>=40 for m in marks):
+	total_marks=sum(marks)
+	percent=total_marks/a
+
+	if(percent >= 75):
+		grade="Distinction"
+	elif(percent>=60):
+		grade="First Division"
+	elif(percent>=50):
+		grade="Second Division"
+	elif(percent>=40):
+		grade="Third Division"
+	print(f"Aggregate Percentage: {percent:.2f}")
+	print(f"Grade: {grade}")
+else:
+	print("Fail")
